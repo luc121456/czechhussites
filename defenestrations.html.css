@@ -1,0 +1,16 @@
+a { color:#DF2525; } 
+a:visited { color:#FF0000; } 
+a:active { color:#5C615E; } 
+a:hover { color:#4F0300; } 
+body { background-color:#000000; padding:0;  margin: 0; }
+.textstyle1 { text-align:left; }
+.textstyle2 { font-size:36pt; font-family:Superclarendon, 'Bookman Old Style', 'URW Bookman', 'URW Bookman L', 'Georgia Pro', Georgia, serif; color:#DF2525; font-weight:bold;  }
+#img_5772fcb4 { position:absolute; left:227px; top:690px; width:25%; background:none; height:auto;  }
+#img_5cfc6b95 { position:absolute; left:287px; top:134px; width:16%; background:none; height:auto;  }
+#text_479e541f { position:absolute; left:37%; top:5%; background:none;  }
+#text_26814feb { position:absolute; left:50%; top:21%; width:637px; height:859px; background:none;  }
+.textstyle3 { text-align:center; }
+.textstyle4 { font-size:20pt; font-family:Baskerville, 'Baskerville Old Face', Garamond, 'Times New Roman', serif; color:#FFFFFF;  }
+#text_6eb94f14 { position:absolute; left:44%; top:123%; background:none;  }
+.textstyle5 { font-size:15pt; font-family:Baskerville, 'Baskerville Old Face', Garamond, 'Times New Roman', serif; color:#DF2525;  }
+.textstyle6 { font-size:12pt; font-family:Arial, Helvetica, sans-serif; color:#000000;  }
